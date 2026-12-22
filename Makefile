@@ -135,6 +135,9 @@ CSHARP_COVERAGE_GATE := --min-executed $(CSHARP_MIN_EXECUTED) $(VGI_ENGINE_EXPEC
 	--allow-skip 'require-env VGI_RULES_WORKER' \
 	--allow-skip 'require-env VGI_REQUIRE_LAUNCHER_TRANSPORT' \
 	--allow-skip 'require-env VGI_MALFORMED_BATCH_WORKER' \
+	--allow-skip 'require-env VGI_FAULT_WORKER' \
+	--allow-skip 'require-env VGI_REGRESSION_WORKER' \
+	--allow-skip 'require-env VGI_WRITABLE_STATS_WORKER' \
 	--allow-skip 'require-env VGI_ROWID_CONSTRAINT_WORKER'
 
 CSHARP_EXAMPLE_BIN          := $(CURDIR)/fixtures/QueryFarm.Vgi.ExampleWorker/bin/Debug/net10.0/vgi-example-worker
