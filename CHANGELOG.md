@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.27.3 (2026-12-22)
+
+Built on QueryFarm.VgiRpc 0.19.2.
+
+- A worker that fails while writing a result no longer ends the stream cleanly, so the query
+  reports an error instead of returning missing rows. A batch whose column count differs from
+  its schema is refused with an error the client sees.
+
 ## 0.27.2 (2026-11-25)
 
 Built on QueryFarm.VgiRpc 0.19.1.
